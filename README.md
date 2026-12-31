@@ -1,16 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,100:8E2DE2&height=220&section=header&text=Gaurav%20Kaushik&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20ML%20Developer%20%E2%80%A2%20Backend%20Engineer&descAlignY=58&descSize=20&descColor=FFFFFF" width="100%" alt="Gaurav Kaushik Banner"/>
+<img src="cards/hero.svg" width="100%" alt="Gaurav Kaushik, final-year B.Tech CS student building AI, ML and full-stack products">
 
-<br/>
+<p>
+<a href="https://www.linkedin.com/in/gaurav-kaushik-16a39530a"><img src="cards/tile-linkedin.svg" width="32.5%" alt="LinkedIn"></a>
+<a href="mailto:kaushikgaurav1809@gmail.com"><img src="cards/tile-email.svg" width="32.5%" alt="Email"></a>
+<a href="https://github.com/1809gaurav?tab=repositories"><img src="cards/tile-code.svg" width="32.5%" alt="Repositories"></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8E2DE2&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=90&lines=Full+Stack+AI%2FML+Engineer;4X+Hackathon+Winner+%7C+2X+Organiser;Mentor+%26+Project+Admin+%40+SSOC+2026" alt="Typing SVG" />
+<img src="cards/activity.svg" width="100%" alt="Contributions per month, streak, active days and busiest day">
 
-<br/>
+<a href="https://github.com/1809gaurav/mind-mitra"><img src="cards/repo-mindmitra.svg" width="100%" alt="MindMitra"></a>
+
+<a href="https://github.com/1809gaurav/Ortho-Sense-AI"><img src="cards/repo-orthosense.svg" width="100%" alt="OrthoSense AI"></a>
+
+<a href="https://github.com/1809gaurav/Trace-"><img src="cards/repo-trace.svg" width="100%" alt="Trace"></a>
+
+<a href="https://github.com/1809gaurav/recursive-node-tree"><img src="cards/repo-node-tree.svg" width="100%" alt="Recursive Node Tree"></a>
+
+<a href="https://github.com/1809gaurav/ROBOWAY"><img src="cards/repo-roboway.svg" width="100%" alt="ROBOWAY"></a>
+
+<img src="cards/graph.svg" width="100%" alt="Contribution graph for the past year">
 
 </div>
 
----
+<details>
+<summary>Experience, achievements and tech stack</summary>
 
 ## About Me
 
@@ -66,14 +81,6 @@ Represented these programs on campus, driving open-source and upskilling partici
 
 **Mentor & Project Admin, SSoC 2026** — Guiding contributors on MindMitra, an open-source mental health platform.
 
----
-
-## Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaurav-kaushik-16a39530a)
-[![Gmail](https://img.shields.io/badge/Gmail-C6FF00?style=for-the-badge&logo=gmail&logoColor=black)](mailto:kaushikgaurav1809@gmail.com)
-
----
 ## Tech Stack
 
 **Languages**
@@ -100,25 +107,4 @@ Represented these programs on campus, driving open-source and upskilling partici
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
 
----
-
-## GitHub Analytics
-
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1809gaurav/1809gaurav/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/1809gaurav/1809gaurav/output/github-contribution-grid-snake.svg" />
-  <img alt="snake contribution graph" src="https://raw.githubusercontent.com/1809gaurav/1809gaurav/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-**From building AI-powered health apps to smart safety systems — always curious, always shipping.**
-
-</div>
+</details>
